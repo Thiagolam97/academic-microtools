@@ -1,8 +1,8 @@
 # 5 分钟极简发布清单
 
 ## 0. 发布前（1 分钟）
-- [ ] 工具已上线，打开 `[LIVE_URL]` 实测一遍
-- [ ] 把 reddit.md 里的 `[LIVE_URL]` 替换成真实地址
+- [ ] 工具已上线，打开 `https://figcomposer.thiago-tools.workers.dev` 实测一遍
+- [ ] 把 reddit.md 里的 `https://figcomposer.thiago-tools.workers.dev` 替换成真实地址
 - [ ] 小红书主页简介写：“FigComposer｜论文多图拼版&期刊规格体检，免费本地运行”，并在简介放链接（链接只放简介，不放笔记）
 
 ## 1. 先发哪篇

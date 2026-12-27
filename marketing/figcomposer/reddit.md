@@ -1,6 +1,6 @@
 # FigComposer Reddit posts
 
-Replace `[LIVE_URL]` after deployment. Check each subreddit's self-promotion rules first; if a sub disallows tool links, post without the link and share it only if someone asks.
+Replace `https://figcomposer.thiago-tools.workers.dev` after deployment. Check each subreddit's self-promotion rules first; if a sub disallows tool links, post without the link and share it only if someone asks.
 
 ---
 
@@ -21,7 +21,7 @@ I've been spending about an hour a day with an AI coding assistant to build some
 
 It runs entirely in the browser. Nothing is uploaded, which mattered to me because I don't want unpublished data going through someone's server.
 
-It's free, no login: [LIVE_URL]
+It's free, no login: https://figcomposer.thiago-tools.workers.dev
 
 It's a side project and surely has rough edges. What would you want from something like this? And which journal specs am I missing?
 
@@ -36,7 +36,7 @@ While putting together figures for my thesis chapters I kept getting bitten by p
 
 So I made a small web tool for myself. You drop in your panels, pick a target (e.g. Nature double column, 183 mm), and it lays them out in a grid, labels them A/B/C/D in Arial, and tells you each panel's effective DPI. It also has a colorblind/grayscale preview, since printed copies are often black and white.
 
-Everything happens in your browser, no upload, no account. [LIVE_URL]
+Everything happens in your browser, no upload, no account. https://figcomposer.thiago-tools.workers.dev
 
 Sharing in case it saves someone else an afternoon. If you try it and something breaks or feels off, I'd really like to hear about it.
 
@@ -51,6 +51,6 @@ Every journal has different column widths, DPI requirements, and label rules, an
 
 How do you and your labs handle this? A shared template? A person who owns figures? Just trial and error with resubmissions?
 
-I'm a PhD student and I ended up building a small browser tool for my own use that applies mm column widths for a few major publishers and flags low effective DPI per panel. It runs locally, so unpublished data stays on your machine. If anyone wants to look at it or tell me what's wrong with the approach: [LIVE_URL]
+I'm a PhD student and I ended up building a small browser tool for my own use that applies mm column widths for a few major publishers and flags low effective DPI per panel. It runs locally, so unpublished data stays on your machine. If anyone wants to look at it or tell me what's wrong with the approach: https://figcomposer.thiago-tools.workers.dev
 
 Mostly I'm interested in how others do this, and whether journal specs I'm not aware of tend to cause trouble.

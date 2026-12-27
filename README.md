@@ -17,7 +17,7 @@ academic-microtools/
 ## 当前状态
 | 项目 | 状态 |
 |---|---|
-| FigComposer 工具 | 开发中/待上线（上线后填 `[LIVE_URL]`） |
+| FigComposer 工具 | 已上线：https://figcomposer.thiago-tools.workers.dev |
 | 营销文案 | 已完成，待发布 |
 | 发布 | 待用户按 POSTING-GUIDE 执行 |
 
@@ -34,6 +34,6 @@ academic-microtools/
 | 统计结果格式化 | p 值、均值±SD 规范表达 |
 
 ## 下一步
-1. 工具上线，替换 `[LIVE_URL]`
+1. ✅ 工具已上线（https://figcomposer.thiago-tools.workers.dev），替换营销文案中的链接
 2. 按 POSTING-GUIDE 发布
 3. 一周后根据评论反馈决定第二个工具
